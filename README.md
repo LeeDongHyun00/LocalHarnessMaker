@@ -1,6 +1,9 @@
 # LocalHarnessMaker
 
-LocalHarnessMaker is a Codex plugin that turns a request into an approved task
+LocalHarnessMaker is a research repository. It holds the hook-based harness
+experiments for Codex that came before the
+[k-superpower](https://github.com/LeeDongHyun00/k-superpower) plugin. The
+prototype here turns a request into an approved task
 contract, verifies completion, continues executor-actionable unfinished work,
 and carries progress into a new session. It contains three lifecycle hooks and
 one skill. GPT-6.1 Sol executes the work; the controller uses `gpt-6-luna` through
